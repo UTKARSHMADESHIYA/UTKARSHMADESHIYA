@@ -1,7 +1,7 @@
 ### About Me
 
 - 👋 Hi, I'm Utkarsh Madeshiya.
-- 🌱 I'm a third-year undergraduate student passionate about coding and technology.
+- 🌱 I'm a Final-year undergraduate student passionate about coding and technology.
 - 📚 Currently pursuing my Computer Science degree at Dr. A.P.J. Abdul Kalam Technical University.
 - 💻 Exploring the world of programming, Machine learning, Web Development and more.
 - 🚀 Eager to learn, collaborate, and contribute to exciting projects.
@@ -15,7 +15,7 @@
 ### Learning Journey
 
 - 🔭 Currently focusing on understanding and contributing the open projects.
-- 🌱 Learning more about Tensorflow.
+- 🌱 Learning more about devlopment, python, and databases.
 - 📚 Seeking to bridge the gap between theory and practical application.
 
 ### Connect with Me
