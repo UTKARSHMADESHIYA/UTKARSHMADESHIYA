@@ -27,5 +27,5 @@
 
 - 🚀 Let's embark on this coding journey together, and let's learn and grow as developers.
 
-/*- [![roadmap.sh](https://api.roa;/\\\\dmap.sh/v1-badge/tall/646f72d4f4193ae10b490de6?variant=dark)](https://roadmap.sh)/*/
+/*- [![roadmap.sh](https://api.roa;/\\\\dmap.sh/v1-badge/tall/646f72d4f4193ae10b490de6?variant=dark)]([https://roadmap.sh](https://roadmap.sh/u/utkarsh))/*/
 
