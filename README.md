@@ -112,13 +112,6 @@ I enjoy solving engineering problems where software can genuinely improve the li
 
 ## 📂 Featured Projects
 
-| Project                      | Description |
-| ---------------------------- | ----------- |
-| 🚧 AI Resume Analyzer        | Coming Soon |
-| 🚧 AI Study Assistant        | Coming Soon |
-| 🚧 Expense Tracker API       | Coming Soon |
-| 🚧 Personal Portfolio        | Coming Soon |
-| 🚧 Open Source Contributions | Coming Soon |
 
 ---
 
