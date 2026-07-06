@@ -3,11 +3,11 @@
 
 # Hi, I'm Utkarsh M. 👋
 
-### Software Engineer • AI Builder • Open Source Enthusiast
+ ### Software Engineering • AI and Ml • Open Source Enthusiast
 
 *"Building software that empowers everyday people through practical AI."*
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Backend+Engineer+in+Progress;Building+AI+for+Everyone;Learning+in+Public;Open+Source+Contributor;Future+M.Tech+Student" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Backend+Engineer+in+Progress;Building+AI+for+Everyone;Learning+in+Public;Open+Source+Contributor;Shipping+Projects " />
 
 </div>
 
@@ -19,23 +19,21 @@
 class Utkarsh:
 
     def __init__(self):
-        self.name = "Utkarsh M."
-        self.location = "India 🇮🇳"
-        self.education = "B.Tech CSE (2025)"
-        self.next_step = "M.Tech (2026)"
-        self.languages = ["Python", "C++"]
-        self.databases = ["SQL", "MongoDB"]
-        self.interests = [
+        self.role = "Computer Science Graduate"
+        self.focus = [
             "Backend Engineering",
-            "Artificial Intelligence",
-            "Cloud",
-            "Open Source"
+            "AI Applications",
+            "Cloud Computing"
         ]
 
-    def mission(self):
-        return (
-            "Build software that makes AI useful "
-            "for everyday people."
+        self.current_goal = (
+            "Become a globally competitive software engineer."
+        )
+
+        self.current_project = "Mission C.OCEAN.DEV"
+
+        self.fun_fact = (
+            "I write poetry and build software."
         )
 ````
 
@@ -95,6 +93,7 @@ I enjoy solving engineering problems where software can genuinely improve the li
 * 🚀 Self Improvement
 * 💻 Technology
 * ✍️ Poetry
+* ☕ Thinking about products and systems
 
 ---
 
@@ -110,7 +109,7 @@ I enjoy solving engineering problems where software can genuinely improve the li
 
 ---
 
-## 📂 Featured Projects
+
 
 
 ---
@@ -118,12 +117,18 @@ I enjoy solving engineering problems where software can genuinely improve the li
 ## 📈 GitHub Stats
 
 <p align="center">
-
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=UTKARSHMADESHIYA&show_icons=true&hide_border=true&rank_icon=github"/>
+    
+<img src="https://github-readme-streak-stats.herokuapp.com?user=UTKARSHMADESHIYA"/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UTKARSHMADESHIYA&layout=compact&hide_border=true"/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=UTKARSHMADESHIYA&theme=github-compact"/>
+
+
+
 </p>
+****
 
 ---
 
@@ -137,7 +142,7 @@ If you're building something that helps people, I'd love to learn more.
 
 <div align="center">
 
-### "Small improvements, compounded daily, become remarkable software."
+### "Curiosity. Consistency. Craft."
 
 ⭐ Thanks for stopping by!
 
